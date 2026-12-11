@@ -66,4 +66,11 @@ pub const BUILDS: &[Build] = &[
         reg_response: MethodSignature { rva: 0x9d1b60, slot: 0xf26168, sha256: "5ae03b7fc1572c0eaf3da7738d0ef03e8ea13b0cd863a708161bf7c80e1f9c85" },
         appoint: MethodSignature { rva: 0x9cdad0, slot: 0xf261c8, sha256: "1443c78086c995b591c62f44f272d5f059f1cc93b6b519266b20d7738aed59f9" },
     },
+    Build { name: "1124", version: 34, timestamp: 0x6af6caf8, image_size: 0xc5bd000,
+        rank: MethodSignature { rva: 0xaadce0, slot: 0x103d078, sha256: "cef77cebcf1d03c5f5d4df8614104d03b8d1e549cc2aa8a5927ce082845e9e6e" },
+        profile: MethodSignature { rva: 0xa95d00, slot: 0x103c658, sha256: "3620f7d150484467c9dfa8d13fe7c61cbf0e5f97b52953897531e2285737ece1" },
+        reg: MethodSignature { rva: 0xab1270, slot: 0x103d130, sha256: "27e85929fd3a4600949143e4e955899688dfcdc611bd27f06944d5525a57789c" },
+        reg_response: MethodSignature { rva: 0xab0320, slot: 0x103d138, sha256: "83e2e27e5c6cb041646f3f343fbb6161b5b5188a6eb779ab921df10540826266" },
+        appoint: MethodSignature { rva: 0xaac290, slot: 0x103d198, sha256: "cb6bb9cde196cdef1fcb0fa47c25d92c2918fa4bf7a81490b54b54942d135d12" },
+    },
 ];

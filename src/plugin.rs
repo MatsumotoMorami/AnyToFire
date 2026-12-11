@@ -38,9 +38,10 @@ const TRUSTED_AC_CATALOG_SHA256: &str = "2a817e42e9d9f6485b81b67104656da9f350c71
 // User-supplied 1013 AC index, separate from optional music_omni.bin.
 const TRUSTED_AC_1013_SHA256: &str = "d197e9cac27ab758e40c7351529eeae7d80165400adfae9535ff2ea7d0ab8bb0";
 const TRUSTED_AC_1027_SHA256: &str = "78ad5f1150602fc8e95265c26526395a016f0d3ea3cc72c2f2c3979695509d30";
+const TRUSTED_AC_1124_SHA256: &str = "ff382922650a232536f1da7f1623511718d018638d7aee6b4ca53988645a2c66";
 const TRUSTED_AC_33_SHA256: &str = "6b7bed978c2734276412f6b51c6624f75a004ddf8257826f622c8fe8415721fc";
 fn trusted_catalog(catalog: &Catalog) -> bool {
-    (catalog.version == 34 && matches!(catalog.sha256.as_str(), TRUSTED_AC_CATALOG_SHA256 | TRUSTED_AC_1013_SHA256 | TRUSTED_AC_1027_SHA256))
+    (catalog.version == 34 && matches!(catalog.sha256.as_str(), TRUSTED_AC_CATALOG_SHA256 | TRUSTED_AC_1013_SHA256 | TRUSTED_AC_1027_SHA256 | TRUSTED_AC_1124_SHA256))
         || (catalog.version == 33 && catalog.sha256 == TRUSTED_AC_33_SHA256)
 }
 
